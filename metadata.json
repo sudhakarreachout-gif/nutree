@@ -1,0 +1,6 @@
+{
+  "name": "NuTree Sip",
+  "description": "Organic Cold-Pressed Juices & Wellness Cafe with custom Smoothie Lab and quiz finder.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

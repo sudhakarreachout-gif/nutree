@@ -1,0 +1,103 @@
+@import "tailwindcss";
+
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,600;0,9..144,800;0,9..144,900;1,9..144,400;1,9..144,600&family=Sora:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap');
+
+@theme {
+  --font-sans: "Sora", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Fraunces", Georgia, serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+  
+  --color-brand-green-50: #f4fdf8;
+  --color-brand-green-100: #e3faec;
+  --color-brand-green-600: #1a5c37;
+  --color-brand-green-700: #124227;
+  --color-brand-green-900: #0a2617;
+}
+
+/* Base boutique styling defaults */
+body {
+  background-color: #FAF6EE;
+  color: #1F2621;
+}
+
+/* Tactile flat shadow buttons and cards (inspired by premium indie micro-sites) */
+.craft-card {
+  background-color: #FFFFFF;
+  border: 2px solid #1F2621;
+  box-shadow: 4px 4px 0px 0px #1F2621;
+  transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.craft-card:hover {
+  transform: translate(-2px, -2px);
+  box-shadow: 6px 6px 0px 0px #1F2621;
+}
+
+.craft-button-solid {
+  background-color: #1A5C37;
+  color: #FFFFFF;
+  border: 2px solid #1F2621;
+  box-shadow: 3px 3px 0px 0px #1F2621;
+  transition: all 0.15s ease-in-out;
+}
+
+.craft-button-solid:hover {
+  transform: translate(-1px, -1px);
+  box-shadow: 4px 4px 0px 0px #1F2621;
+  background-color: #134428;
+}
+
+.craft-button-solid:active {
+  transform: translate(2px, 2px);
+  box-shadow: 0px 0px 0px 0px #1F2621;
+}
+
+.craft-button-outline {
+  background-color: transparent;
+  color: #1F2621;
+  border: 2px solid #1F2621;
+  box-shadow: 3px 3px 0px 0px #1F2621;
+  transition: all 0.15s ease-in-out;
+}
+
+.craft-button-outline:hover {
+  transform: translate(-1px, -1px);
+  box-shadow: 4px 4px 0px 0px #1F2621;
+  background-color: #FAF6EE;
+}
+
+.craft-button-outline:active {
+  transform: translate(2px, 2px);
+  box-shadow: 0px 0px 0px 0px #1F2621;
+}
+
+/* Custom premium scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #FAF6EE;
+}
+::-webkit-scrollbar-thumb {
+  background: #D5CEBE;
+  border: 2px solid #FAF6EE;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #1F2621;
+}
+
+/* Glassmorphism utility */
+.glass-panel {
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 2px solid #1F2621;
+}
+
+/* Custom decorative stamps and icons */
+.stamp-border {
+  border: 2px dashed #D5CEBE;
+}
+
